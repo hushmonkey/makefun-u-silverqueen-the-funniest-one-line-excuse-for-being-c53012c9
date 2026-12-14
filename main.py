@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-line late excuse for make.fun: cat locked the door, now charging rent."""
+"""One-line late excuse that writes to /output/entry.txt for the make.fun judge."""
 
 TEXT = "I'm late because my cat locked the front door from inside and is now charging rent."
 

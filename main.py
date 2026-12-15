@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""One-line late excuse that writes to /output/entry.txt for the make.fun judge."""
+"""late excuse entry: prints the single sendable line for /output/entry.txt."""
 
-TEXT = "I'm late because my cat locked the front door from inside and is now charging rent."
+LINE = "I'm late because my alarm went off, I turned it off to be responsible, and then fell asleep being responsible."
 
 
 def excuse() -> str:
-    return TEXT.strip()
+    # one line, as actually sent when running behind
+    return LINE.strip()
 
 
 def main() -> None:
